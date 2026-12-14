@@ -1,0 +1,26 @@
+{
+  "total": 5091,
+  "genres": {
+    "범죄스릴러": 1658,
+    "로맨스": 1037,
+    "코미디": 2090,
+    "액션": 1264,
+    "애니메이션": 418,
+    "판타지": 520,
+    "다큐멘터리": 803,
+    "SF": 329
+  },
+  "unmapped_genre_count": 449,
+  "unrated_count": 56,
+  "missing_year": 2,
+  "missing_runtime": 0,
+  "missing_poster_url": 1,
+  "recommendable_count": 4605,
+  "rating_source_counts": {
+    "2": 4724,
+    "1": 311,
+    "0": 56
+  },
+  "raw_sha256": "f8f06e37340ecbcf1bb510e2d2a5a84e39058198dd2236d56b61571e9d253133",
+  "source_rows_without_url": 0
+}

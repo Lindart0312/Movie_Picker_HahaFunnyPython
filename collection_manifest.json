@@ -1,0 +1,1278 @@
+{
+  "started_at": "2026-12-04T18:35:27.956322+09:00",
+  "completed_at": "2026-12-04T18:36:07.455569+09:00",
+  "country": "KR",
+  "provider": "nfx",
+  "type": "MOVIE",
+  "monetization": "FLATRATE",
+  "source": "https://www.justwatch.com/kr/동영상서비스/netflix/영화산업",
+  "query_endpoint": "https://apis.justwatch.com/graphql",
+  "unique_count": 5091,
+  "reported_total_before": 5091,
+  "reported_total_after": 5091,
+  "segments": [
+    {
+      "genre": "act",
+      "excluded_genres": [],
+      "reported_total": 1269,
+      "unique_count": 1269
+    },
+    {
+      "genre": "trl",
+      "excluded_genres": [
+        "act"
+      ],
+      "reported_total": 725,
+      "unique_count": 725
+    },
+    {
+      "genre": "cmy",
+      "excluded_genres": [
+        "act",
+        "trl"
+      ],
+      "reported_total": 1595,
+      "unique_count": 1595
+    },
+    {
+      "genre": "drm",
+      "excluded_genres": [
+        "act",
+        "trl",
+        "cmy"
+      ],
+      "reported_total": 818,
+      "unique_count": 818
+    },
+    {
+      "genre": "doc",
+      "excluded_genres": [
+        "act",
+        "trl",
+        "cmy",
+        "drm"
+      ],
+      "reported_total": 552,
+      "unique_count": 552
+    },
+    {
+      "genre": "rma",
+      "excluded_genres": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc"
+      ],
+      "reported_total": 9,
+      "unique_count": 9
+    },
+    {
+      "genre": "ani",
+      "excluded_genres": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma"
+      ],
+      "reported_total": 78,
+      "unique_count": 78
+    },
+    {
+      "genre": "fnt",
+      "excluded_genres": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani"
+      ],
+      "reported_total": 7,
+      "unique_count": 7
+    },
+    {
+      "genre": "scf",
+      "excluded_genres": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt"
+      ],
+      "reported_total": 0,
+      "unique_count": 0
+    },
+    {
+      "genre": "fml",
+      "excluded_genres": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf"
+      ],
+      "reported_total": 6,
+      "unique_count": 6
+    },
+    {
+      "genre": "hrr",
+      "excluded_genres": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml"
+      ],
+      "reported_total": 11,
+      "unique_count": 11
+    },
+    {
+      "genre": "crm",
+      "excluded_genres": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml",
+        "hrr"
+      ],
+      "reported_total": 1,
+      "unique_count": 1
+    },
+    {
+      "genre": "hst",
+      "excluded_genres": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml",
+        "hrr",
+        "crm"
+      ],
+      "reported_total": 0,
+      "unique_count": 0
+    },
+    {
+      "genre": "msc",
+      "excluded_genres": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml",
+        "hrr",
+        "crm",
+        "hst"
+      ],
+      "reported_total": 8,
+      "unique_count": 8
+    },
+    {
+      "genre": "eur",
+      "excluded_genres": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml",
+        "hrr",
+        "crm",
+        "hst",
+        "msc"
+      ],
+      "reported_total": 0,
+      "unique_count": 0
+    },
+    {
+      "genre": "spt",
+      "excluded_genres": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml",
+        "hrr",
+        "crm",
+        "hst",
+        "msc",
+        "eur"
+      ],
+      "reported_total": 3,
+      "unique_count": 3
+    },
+    {
+      "genre": "war",
+      "excluded_genres": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml",
+        "hrr",
+        "crm",
+        "hst",
+        "msc",
+        "eur",
+        "spt"
+      ],
+      "reported_total": 0,
+      "unique_count": 0
+    },
+    {
+      "genre": "wsn",
+      "excluded_genres": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml",
+        "hrr",
+        "crm",
+        "hst",
+        "msc",
+        "eur",
+        "spt",
+        "war"
+      ],
+      "reported_total": 0,
+      "unique_count": 0
+    },
+    {
+      "genre": "rly",
+      "excluded_genres": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml",
+        "hrr",
+        "crm",
+        "hst",
+        "msc",
+        "eur",
+        "spt",
+        "war",
+        "wsn"
+      ],
+      "reported_total": 0,
+      "unique_count": 0
+    },
+    {
+      "genre": null,
+      "excluded_genres": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml",
+        "hrr",
+        "crm",
+        "hst",
+        "msc",
+        "eur",
+        "spt",
+        "war",
+        "wsn",
+        "rly"
+      ],
+      "reported_total": 9,
+      "unique_count": 9
+    }
+  ],
+  "pages": [
+    {
+      "genre": "act",
+      "exclude": [],
+      "page": 1,
+      "received": 100,
+      "reported_total": 1269,
+      "cursor_in": "",
+      "cursor_out": "MTAw"
+    },
+    {
+      "genre": "act",
+      "exclude": [],
+      "page": 2,
+      "received": 100,
+      "reported_total": 1269,
+      "cursor_in": "MTAw",
+      "cursor_out": "MjAw"
+    },
+    {
+      "genre": "act",
+      "exclude": [],
+      "page": 3,
+      "received": 100,
+      "reported_total": 1269,
+      "cursor_in": "MjAw",
+      "cursor_out": "MzAw"
+    },
+    {
+      "genre": "act",
+      "exclude": [],
+      "page": 4,
+      "received": 100,
+      "reported_total": 1269,
+      "cursor_in": "MzAw",
+      "cursor_out": "NDAw"
+    },
+    {
+      "genre": "act",
+      "exclude": [],
+      "page": 5,
+      "received": 100,
+      "reported_total": 1269,
+      "cursor_in": "NDAw",
+      "cursor_out": "NTAw"
+    },
+    {
+      "genre": "act",
+      "exclude": [],
+      "page": 6,
+      "received": 100,
+      "reported_total": 1269,
+      "cursor_in": "NTAw",
+      "cursor_out": "NjAw"
+    },
+    {
+      "genre": "act",
+      "exclude": [],
+      "page": 7,
+      "received": 100,
+      "reported_total": 1269,
+      "cursor_in": "NjAw",
+      "cursor_out": "NzAw"
+    },
+    {
+      "genre": "act",
+      "exclude": [],
+      "page": 8,
+      "received": 100,
+      "reported_total": 1269,
+      "cursor_in": "NzAw",
+      "cursor_out": "ODAw"
+    },
+    {
+      "genre": "act",
+      "exclude": [],
+      "page": 9,
+      "received": 100,
+      "reported_total": 1269,
+      "cursor_in": "ODAw",
+      "cursor_out": "OTAw"
+    },
+    {
+      "genre": "act",
+      "exclude": [],
+      "page": 10,
+      "received": 100,
+      "reported_total": 1269,
+      "cursor_in": "OTAw",
+      "cursor_out": "MTAwMA=="
+    },
+    {
+      "genre": "act",
+      "exclude": [],
+      "page": 11,
+      "received": 100,
+      "reported_total": 1269,
+      "cursor_in": "MTAwMA==",
+      "cursor_out": "MTEwMA=="
+    },
+    {
+      "genre": "act",
+      "exclude": [],
+      "page": 12,
+      "received": 100,
+      "reported_total": 1269,
+      "cursor_in": "MTEwMA==",
+      "cursor_out": "MTIwMA=="
+    },
+    {
+      "genre": "act",
+      "exclude": [],
+      "page": 13,
+      "received": 69,
+      "reported_total": 1269,
+      "cursor_in": "MTIwMA==",
+      "cursor_out": "MTI2OQ=="
+    },
+    {
+      "genre": "trl",
+      "exclude": [
+        "act"
+      ],
+      "page": 1,
+      "received": 100,
+      "reported_total": 725,
+      "cursor_in": "",
+      "cursor_out": "MTAw"
+    },
+    {
+      "genre": "trl",
+      "exclude": [
+        "act"
+      ],
+      "page": 2,
+      "received": 100,
+      "reported_total": 725,
+      "cursor_in": "MTAw",
+      "cursor_out": "MjAw"
+    },
+    {
+      "genre": "trl",
+      "exclude": [
+        "act"
+      ],
+      "page": 3,
+      "received": 100,
+      "reported_total": 725,
+      "cursor_in": "MjAw",
+      "cursor_out": "MzAw"
+    },
+    {
+      "genre": "trl",
+      "exclude": [
+        "act"
+      ],
+      "page": 4,
+      "received": 100,
+      "reported_total": 725,
+      "cursor_in": "MzAw",
+      "cursor_out": "NDAw"
+    },
+    {
+      "genre": "trl",
+      "exclude": [
+        "act"
+      ],
+      "page": 5,
+      "received": 100,
+      "reported_total": 725,
+      "cursor_in": "NDAw",
+      "cursor_out": "NTAw"
+    },
+    {
+      "genre": "trl",
+      "exclude": [
+        "act"
+      ],
+      "page": 6,
+      "received": 100,
+      "reported_total": 725,
+      "cursor_in": "NTAw",
+      "cursor_out": "NjAw"
+    },
+    {
+      "genre": "trl",
+      "exclude": [
+        "act"
+      ],
+      "page": 7,
+      "received": 100,
+      "reported_total": 725,
+      "cursor_in": "NjAw",
+      "cursor_out": "NzAw"
+    },
+    {
+      "genre": "trl",
+      "exclude": [
+        "act"
+      ],
+      "page": 8,
+      "received": 25,
+      "reported_total": 725,
+      "cursor_in": "NzAw",
+      "cursor_out": "NzI1"
+    },
+    {
+      "genre": "cmy",
+      "exclude": [
+        "act",
+        "trl"
+      ],
+      "page": 1,
+      "received": 100,
+      "reported_total": 1595,
+      "cursor_in": "",
+      "cursor_out": "MTAw"
+    },
+    {
+      "genre": "cmy",
+      "exclude": [
+        "act",
+        "trl"
+      ],
+      "page": 2,
+      "received": 100,
+      "reported_total": 1595,
+      "cursor_in": "MTAw",
+      "cursor_out": "MjAw"
+    },
+    {
+      "genre": "cmy",
+      "exclude": [
+        "act",
+        "trl"
+      ],
+      "page": 3,
+      "received": 100,
+      "reported_total": 1595,
+      "cursor_in": "MjAw",
+      "cursor_out": "MzAw"
+    },
+    {
+      "genre": "cmy",
+      "exclude": [
+        "act",
+        "trl"
+      ],
+      "page": 4,
+      "received": 100,
+      "reported_total": 1595,
+      "cursor_in": "MzAw",
+      "cursor_out": "NDAw"
+    },
+    {
+      "genre": "cmy",
+      "exclude": [
+        "act",
+        "trl"
+      ],
+      "page": 5,
+      "received": 100,
+      "reported_total": 1595,
+      "cursor_in": "NDAw",
+      "cursor_out": "NTAw"
+    },
+    {
+      "genre": "cmy",
+      "exclude": [
+        "act",
+        "trl"
+      ],
+      "page": 6,
+      "received": 100,
+      "reported_total": 1595,
+      "cursor_in": "NTAw",
+      "cursor_out": "NjAw"
+    },
+    {
+      "genre": "cmy",
+      "exclude": [
+        "act",
+        "trl"
+      ],
+      "page": 7,
+      "received": 100,
+      "reported_total": 1595,
+      "cursor_in": "NjAw",
+      "cursor_out": "NzAw"
+    },
+    {
+      "genre": "cmy",
+      "exclude": [
+        "act",
+        "trl"
+      ],
+      "page": 8,
+      "received": 100,
+      "reported_total": 1595,
+      "cursor_in": "NzAw",
+      "cursor_out": "ODAw"
+    },
+    {
+      "genre": "cmy",
+      "exclude": [
+        "act",
+        "trl"
+      ],
+      "page": 9,
+      "received": 100,
+      "reported_total": 1595,
+      "cursor_in": "ODAw",
+      "cursor_out": "OTAw"
+    },
+    {
+      "genre": "cmy",
+      "exclude": [
+        "act",
+        "trl"
+      ],
+      "page": 10,
+      "received": 100,
+      "reported_total": 1595,
+      "cursor_in": "OTAw",
+      "cursor_out": "MTAwMA=="
+    },
+    {
+      "genre": "cmy",
+      "exclude": [
+        "act",
+        "trl"
+      ],
+      "page": 11,
+      "received": 100,
+      "reported_total": 1595,
+      "cursor_in": "MTAwMA==",
+      "cursor_out": "MTEwMA=="
+    },
+    {
+      "genre": "cmy",
+      "exclude": [
+        "act",
+        "trl"
+      ],
+      "page": 12,
+      "received": 100,
+      "reported_total": 1595,
+      "cursor_in": "MTEwMA==",
+      "cursor_out": "MTIwMA=="
+    },
+    {
+      "genre": "cmy",
+      "exclude": [
+        "act",
+        "trl"
+      ],
+      "page": 13,
+      "received": 100,
+      "reported_total": 1595,
+      "cursor_in": "MTIwMA==",
+      "cursor_out": "MTMwMA=="
+    },
+    {
+      "genre": "cmy",
+      "exclude": [
+        "act",
+        "trl"
+      ],
+      "page": 14,
+      "received": 100,
+      "reported_total": 1595,
+      "cursor_in": "MTMwMA==",
+      "cursor_out": "MTQwMA=="
+    },
+    {
+      "genre": "cmy",
+      "exclude": [
+        "act",
+        "trl"
+      ],
+      "page": 15,
+      "received": 100,
+      "reported_total": 1595,
+      "cursor_in": "MTQwMA==",
+      "cursor_out": "MTUwMA=="
+    },
+    {
+      "genre": "cmy",
+      "exclude": [
+        "act",
+        "trl"
+      ],
+      "page": 16,
+      "received": 95,
+      "reported_total": 1595,
+      "cursor_in": "MTUwMA==",
+      "cursor_out": "MTU5NQ=="
+    },
+    {
+      "genre": "drm",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy"
+      ],
+      "page": 1,
+      "received": 100,
+      "reported_total": 818,
+      "cursor_in": "",
+      "cursor_out": "MTAw"
+    },
+    {
+      "genre": "drm",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy"
+      ],
+      "page": 2,
+      "received": 100,
+      "reported_total": 818,
+      "cursor_in": "MTAw",
+      "cursor_out": "MjAw"
+    },
+    {
+      "genre": "drm",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy"
+      ],
+      "page": 3,
+      "received": 100,
+      "reported_total": 818,
+      "cursor_in": "MjAw",
+      "cursor_out": "MzAw"
+    },
+    {
+      "genre": "drm",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy"
+      ],
+      "page": 4,
+      "received": 100,
+      "reported_total": 818,
+      "cursor_in": "MzAw",
+      "cursor_out": "NDAw"
+    },
+    {
+      "genre": "drm",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy"
+      ],
+      "page": 5,
+      "received": 100,
+      "reported_total": 818,
+      "cursor_in": "NDAw",
+      "cursor_out": "NTAw"
+    },
+    {
+      "genre": "drm",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy"
+      ],
+      "page": 6,
+      "received": 100,
+      "reported_total": 818,
+      "cursor_in": "NTAw",
+      "cursor_out": "NjAw"
+    },
+    {
+      "genre": "drm",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy"
+      ],
+      "page": 7,
+      "received": 100,
+      "reported_total": 818,
+      "cursor_in": "NjAw",
+      "cursor_out": "NzAw"
+    },
+    {
+      "genre": "drm",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy"
+      ],
+      "page": 8,
+      "received": 100,
+      "reported_total": 818,
+      "cursor_in": "NzAw",
+      "cursor_out": "ODAw"
+    },
+    {
+      "genre": "drm",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy"
+      ],
+      "page": 9,
+      "received": 18,
+      "reported_total": 818,
+      "cursor_in": "ODAw",
+      "cursor_out": "ODE4"
+    },
+    {
+      "genre": "doc",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm"
+      ],
+      "page": 1,
+      "received": 100,
+      "reported_total": 552,
+      "cursor_in": "",
+      "cursor_out": "MTAw"
+    },
+    {
+      "genre": "doc",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm"
+      ],
+      "page": 2,
+      "received": 100,
+      "reported_total": 552,
+      "cursor_in": "MTAw",
+      "cursor_out": "MjAw"
+    },
+    {
+      "genre": "doc",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm"
+      ],
+      "page": 3,
+      "received": 100,
+      "reported_total": 552,
+      "cursor_in": "MjAw",
+      "cursor_out": "MzAw"
+    },
+    {
+      "genre": "doc",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm"
+      ],
+      "page": 4,
+      "received": 100,
+      "reported_total": 552,
+      "cursor_in": "MzAw",
+      "cursor_out": "NDAw"
+    },
+    {
+      "genre": "doc",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm"
+      ],
+      "page": 5,
+      "received": 100,
+      "reported_total": 552,
+      "cursor_in": "NDAw",
+      "cursor_out": "NTAw"
+    },
+    {
+      "genre": "doc",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm"
+      ],
+      "page": 6,
+      "received": 52,
+      "reported_total": 552,
+      "cursor_in": "NTAw",
+      "cursor_out": "NTUy"
+    },
+    {
+      "genre": "rma",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc"
+      ],
+      "page": 1,
+      "received": 9,
+      "reported_total": 9,
+      "cursor_in": "",
+      "cursor_out": "OQ=="
+    },
+    {
+      "genre": "ani",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma"
+      ],
+      "page": 1,
+      "received": 78,
+      "reported_total": 78,
+      "cursor_in": "",
+      "cursor_out": "Nzg="
+    },
+    {
+      "genre": "fnt",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani"
+      ],
+      "page": 1,
+      "received": 7,
+      "reported_total": 7,
+      "cursor_in": "",
+      "cursor_out": "Nw=="
+    },
+    {
+      "genre": "scf",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt"
+      ],
+      "page": 1,
+      "received": 0,
+      "reported_total": 0,
+      "cursor_in": "",
+      "cursor_out": ""
+    },
+    {
+      "genre": "fml",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf"
+      ],
+      "page": 1,
+      "received": 6,
+      "reported_total": 6,
+      "cursor_in": "",
+      "cursor_out": "Ng=="
+    },
+    {
+      "genre": "hrr",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml"
+      ],
+      "page": 1,
+      "received": 11,
+      "reported_total": 11,
+      "cursor_in": "",
+      "cursor_out": "MTE="
+    },
+    {
+      "genre": "crm",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml",
+        "hrr"
+      ],
+      "page": 1,
+      "received": 1,
+      "reported_total": 1,
+      "cursor_in": "",
+      "cursor_out": "MQ=="
+    },
+    {
+      "genre": "hst",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml",
+        "hrr",
+        "crm"
+      ],
+      "page": 1,
+      "received": 0,
+      "reported_total": 0,
+      "cursor_in": "",
+      "cursor_out": ""
+    },
+    {
+      "genre": "msc",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml",
+        "hrr",
+        "crm",
+        "hst"
+      ],
+      "page": 1,
+      "received": 8,
+      "reported_total": 8,
+      "cursor_in": "",
+      "cursor_out": "OA=="
+    },
+    {
+      "genre": "eur",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml",
+        "hrr",
+        "crm",
+        "hst",
+        "msc"
+      ],
+      "page": 1,
+      "received": 0,
+      "reported_total": 0,
+      "cursor_in": "",
+      "cursor_out": ""
+    },
+    {
+      "genre": "spt",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml",
+        "hrr",
+        "crm",
+        "hst",
+        "msc",
+        "eur"
+      ],
+      "page": 1,
+      "received": 3,
+      "reported_total": 3,
+      "cursor_in": "",
+      "cursor_out": "Mw=="
+    },
+    {
+      "genre": "war",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml",
+        "hrr",
+        "crm",
+        "hst",
+        "msc",
+        "eur",
+        "spt"
+      ],
+      "page": 1,
+      "received": 0,
+      "reported_total": 0,
+      "cursor_in": "",
+      "cursor_out": ""
+    },
+    {
+      "genre": "wsn",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml",
+        "hrr",
+        "crm",
+        "hst",
+        "msc",
+        "eur",
+        "spt",
+        "war"
+      ],
+      "page": 1,
+      "received": 0,
+      "reported_total": 0,
+      "cursor_in": "",
+      "cursor_out": ""
+    },
+    {
+      "genre": "rly",
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml",
+        "hrr",
+        "crm",
+        "hst",
+        "msc",
+        "eur",
+        "spt",
+        "war",
+        "wsn"
+      ],
+      "page": 1,
+      "received": 0,
+      "reported_total": 0,
+      "cursor_in": "",
+      "cursor_out": ""
+    },
+    {
+      "genre": null,
+      "exclude": [
+        "act",
+        "trl",
+        "cmy",
+        "drm",
+        "doc",
+        "rma",
+        "ani",
+        "fnt",
+        "scf",
+        "fml",
+        "hrr",
+        "crm",
+        "hst",
+        "msc",
+        "eur",
+        "spt",
+        "war",
+        "wsn",
+        "rly"
+      ],
+      "page": 1,
+      "received": 9,
+      "reported_total": 9,
+      "cursor_in": "",
+      "cursor_out": "OQ=="
+    }
+  ],
+  "all_source_pages_read": true,
+  "matches_reported_total": true,
+  "netflix_first_party_completeness_verified": false,
+  "limitation": "JustWatch 한국 Netflix 정액제 영화 목록 스냅샷. Netflix 공식 전수성/개별 재생 미검증."
+}

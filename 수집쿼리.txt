@@ -1,0 +1,10 @@
+query Catalog($after: String!, $genres: [String!]!, $exclude: [String!]!) {
+ popularTitles(country: KR, first: 100, after: $after, sortBy: POPULAR,
+ filter: {packages: ["nfx"], objectTypes: [MOVIE], monetizationTypes: [FLATRATE],
+ genres: $genres, excludeGenres: $exclude}) {
+ totalCount pageInfo {endCursor hasNextPage}
+ edges {node {id objectType content(country: KR, language: ko) {
+ title fullPath originalReleaseYear runtime genres {shortName} posterUrl
+ scoring {imdbScore imdbVotes tmdbScore tomatoMeter}
+ }}}
+ }}
